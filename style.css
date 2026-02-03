@@ -1,0 +1,68 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.container {
+    background: white;
+    width: 420px;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+h2 {
+    text-align: center;
+}
+
+.form {
+    display: flex;
+    gap: 5px;
+    margin-bottom: 15px;
+}
+
+.form input, .form select, .form button {
+    padding: 6px;
+}
+
+.totals {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.filter {
+    margin-bottom: 10px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    padding: 6px;
+    margin-bottom: 6px;
+    border-radius: 5px;
+}
+
+.income {
+    background: #d4edda;
+    color: green;
+}
+
+.expense {
+    background: #f8d7da;
+    color: red;
+}
+
+button.delete {
+    background: black;
+    color: white;
+    border: none;
+    padding: 2px 6px;
+    cursor: pointer;
+}
